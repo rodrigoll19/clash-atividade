@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Royale</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+        }
+
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+
+
+        p {
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Clash Royale</h1>
+
+
+        <p>
+            Clash Royale é um jogo de estratégia em tempo real gratuito para
+            celulares (iOS e Android), desenvolvido pela Supercell.
+        </p>
+
+
+        <p>
+            O objetivo principal é destruir as torres do adversário enquanto
+            defende as suas próprias usando um baralho de 8 cartas, que inclui
+            tropas, feitiços e construções.
+        </p>
+    </div>
+</body>
+</html>
